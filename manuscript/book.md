@@ -8,11 +8,11 @@ Published by [dxsrc](https://dxsrc.org/), c/o Jens Oliver Meiert, Apartado de co
 Editor: Gabriele Kretzschmar
 Consultants: Ganesh Subramanian, Yaroslav Kiyenko
 
-_The Web Development Glossary_ is licensed under a [CC BY–SA 4.0 (Attribution–ShareAlike 4.0 International) license](https://creativecommons.org/licenses/by-sa/4.0/).
+_The Web Development Glossary_ is licensed under a [CC BY-SA 4.0 (Attribution-ShareAlike 4.0 International) license](https://creativecommons.org/licenses/by-sa/4.0/).
 
-I> Material from [Wikipedia](https://en.wikipedia.org/wiki/Main_Page) is licensed under a [CC BY–SA 3.0 license](https://creativecommons.org/licenses/by-sa/3.0/).
+I> Material from [Wikipedia](https://en.wikipedia.org/wiki/Main_Page) is licensed under a [CC BY-SA 3.0 license](https://creativecommons.org/licenses/by-sa/3.0/).
 I>
-I> Material from [MDN Web Docs](https://developer.mozilla.org/) is licensed under a [CC BY–SA 2.5 license](https://creativecommons.org/licenses/by-sa/2.5/).
+I> Material from [MDN Web Docs](https://developer.mozilla.org/) is licensed under a [CC BY-SA 2.5 license](https://creativecommons.org/licenses/by-sa/2.5/).
 I>
 I> Material from the [HTML Living Standard](https://html.spec.whatwg.org/) is licensed under a [CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/).
 
@@ -22,4 +22,4 @@ Contact +34-624419643 or info@dxsrc.org for questions and more information.
 
 Follow [dxsrc on Mastodon](https://mas.to/@dxsrc) ([and other networks](https://dxsrc.org/posts/2024/frontend-dogma-on-the-web/)).
 
-[1.5.20]
+[1.5.21]
