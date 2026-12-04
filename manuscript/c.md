@@ -81,7 +81,7 @@ Cascading HTML Style Sheets
 : A style sheet language proposal drafted in 1994 by Håkon Wium Lie. ℹ︎ [w3.org/People/howcome/p/cascade](https://www.w3.org/People/howcome/p/cascade.html)
 
 Cascading Style Sheets
-: A style sheet language that allows to manage the presentation of markup languages like HTML or XML. The first final specification of CSS was published in 1996 by Håkon Wium Lie and Bert Bos. ℹ︎ [w3.org/Style/CSS](https://www.w3.org/Style/CSS/)
+: A style sheet language that allows managing the presentation of markup languages like HTML or XML. The first final specification of CSS was published in 1996 by Håkon Wium Lie and Bert Bos. ℹ︎ [w3.org/Style/CSS](https://www.w3.org/Style/CSS/)
 
 Case
 : In engineering, as _use_ case, a list of actions or event steps typically defining the interactions between a role (known in UML as an actor) and a system to achieve a goal. The actor can be a human or other external system. In systems engineering, use cases are used at a higher level than within software engineering, often representing missions or stakeholder goals. [†](#w-case-engineering)
@@ -544,7 +544,7 @@ Content Management System
 : A software application that can be used to manage the creation and modification of digital content. CMSs are typically used for Enterprise Content Management (ECM) and Web Content Management (WCM). ECM typically supports multiple users in a collaborative environment by integrating document management, digital asset management and record retention. Alternatively, WCM is the collaborative authoring for websites and may include text and embed graphics, photos, video, audio, maps, and program code that display content and interact with the user. [†](#w-cms)
 
 Content negotiation
-: Server- or agent-driven mechanisms that allow to serve different versions of a document (or more generally, representations of a resource) at the same URL, so that user agents can specify which version fits their capabilities the best. Examples include requesting and receiving documents in a preferred language, or media files in a particular format. [†](#w-content-negotiation)
+: Server- or agent-driven mechanisms that allow serving different versions of a document (or more generally, representations of a resource) at the same URL, so that user agents can specify which version fits their capabilities the best. Examples include requesting and receiving documents in a preferred language, or media files in a particular format. [†](#w-content-negotiation)
 
 Content network
 : A network of websites that uses and is accessible through a particular advertising platform, that is, that can be advertised on through the respective ad platform.
@@ -749,13 +749,13 @@ CSS Object Model
 : A map of all CSS selectors and relevant properties for each selector in the form of tree, with root node, sibling, descendant, child, and other relationships. The CSSOM is similar to the Document Object Model (DOM). Both of them are part of the critical rendering path which is a series of steps that must happen to properly render a website. [‡](#m-cssom)
 
 CSS preprocessor
-: A program that allows to generate CSS from the preprocessor’s own unique syntax. There are many CSS preprocessors to choose from, however most CSS preprocessors add features that do not exist in pure CSS, such as mixins, selector nesting, or inheritance selectors. These features make the CSS structure more readable and easier to maintain. [‡](#m-css-preprocessor)
+: A program that allows generating CSS from the preprocessor’s own unique syntax. There are many CSS preprocessors to choose from, however most CSS preprocessors add features that do not exist in pure CSS, such as mixins, selector nesting, or inheritance selectors. These features make the CSS structure more readable and easier to maintain. [‡](#m-css-preprocessor)
 
 CSS Zen Garden
 : A web development resource “built to demonstrate what can be accomplished visually through CSS-based design.” Style sheets contributed by web designers and developers from around the world are used to change the visual presentation of a single HTML file, producing hundreds of different designs. Aside from reference to an external CSS file, the HTML markup itself never changes. All visual differences are the result of the CSS (and supporting imagery). CSS Zen Garden is a poster child for CSS-only redesigning. It was created in 2003 by Dave Shea. [†](#w-css-zen-garden) ℹ︎ [csszengarden.com](https://www.csszengarden.com/)
 
 CSS-in-JS
-: A styling technique in which JavaScript is used to style components. When this JavaScript is parsed, CSS is generated (usually as a `style` element) and attached to the DOM. CSS-in-JS allows to abstract CSS to the component level itself, using JavaScript to describe styles in a declarative and maintainable way. There are multiple implementations of this concept such as styled components or JSS. [†](#w-css-in-js) ℹ︎ [cssinjs.org](https://cssinjs.org/)
+: A styling technique in which JavaScript is used to style components. When this JavaScript is parsed, CSS is generated (usually as a `style` element) and attached to the DOM. CSS-in-JS allows abstracting CSS to the component level itself, using JavaScript to describe styles in a declarative and maintainable way. There are multiple implementations of this concept such as styled components or JSS. [†](#w-css-in-js) ℹ︎ [cssinjs.org](https://cssinjs.org/)
 
 CSS-Tricks
 : A popular web development online magazine and CSS resource. CSS-Tricks was founded in 2007 by Chris Coyier. ℹ︎ [css-tricks.com](https://css-tricks.com/)

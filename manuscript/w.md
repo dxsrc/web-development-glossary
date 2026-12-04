@@ -110,7 +110,7 @@ Web feed
 : → Feed
 
 Web font
-: A CSS feature that allows to specify font files to be downloaded along with a website as it is accessed, meaning that any browser that supports web fonts can use exactly the fonts defined. Web fonts are based on CSS `@font-face` rules, which specify the font file(s) to download. Several services, like Google Fonts, make it easy to choose and implement web fonts. [‡](#m-web-font)
+: A CSS feature that allows specifying font files to be downloaded along with a website as it is accessed, meaning that any browser that supports web fonts can use exactly the fonts defined. Web fonts are based on CSS `@font-face` rules, which specify the font file(s) to download. Several services, like Google Fonts, make it easy to choose and implement web fonts. [‡](#m-web-font)
 
 Web forms
 : A revision of HTML forms that influenced and got integrated into HTML 5. The first draft for Web Forms was released in 2003. ℹ︎ [w3.org/TR/web-forms-2](https://www.w3.org/TR/web-forms-2/)
@@ -125,7 +125,7 @@ Web Hypertext Application Technology Working Group
 : A community of people interested in evolving HTML and related technologies. The WHATWG was founded by individuals from Apple, the Mozilla Foundation, and Opera, leading web browser vendors, in 2004. Google subsequently joined the WHATWG with the move of the then-editor of the WHATWG specifications, Ian Hickson, from Opera to Google. The central organizational membership and control of WHATWG today—its “Steering Group”—consists of Apple, Mozilla, Google, and Microsoft. WHATWG has a small, invitation-only oversight committee, “Members,” which has the power to impeach the editor of the specifications. [†](#w-whatwg) ℹ︎ [whatwg.org](https://whatwg.org/)
 
 Web IDL
-: An interface description language (IDL) format for describing application programming interfaces (APIs) that are intended to be implemented in web browsers. Web IDL is an IDL variant with a number of features that allow to more easily describe the behavior of common script objects in a web context, and a mapping of how interfaces described with Web IDL correspond to language constructs within an ECMAScript execution environment. [†](#w-web-idl) ℹ︎ [webidl.spec.whatwg.org](https://webidl.spec.whatwg.org/)
+: An interface description language (IDL) format for describing application programming interfaces (APIs) that are intended to be implemented in web browsers. Web IDL is an IDL variant with a number of features that make it easier to describe the behavior of common script objects in a web context, and a mapping of how interfaces described with Web IDL correspond to language constructs within an ECMAScript execution environment. [†](#w-web-idl) ℹ︎ [webidl.spec.whatwg.org](https://webidl.spec.whatwg.org/)
 
 Web indexing
 : The indexing of contents of a website or of the Internet—the Surface Web—as a whole. Individual websites or intranets may use a back-of-the-book index, while search engines usually use keywords and metadata to provide a more useful vocabulary for Internet or on-site searching. [†](#w-web-indexing)

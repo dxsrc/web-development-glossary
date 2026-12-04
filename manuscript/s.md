@@ -193,7 +193,7 @@ Semantic Versioning
 : A versioning scheme. SemVer uses a sequence of three digits (`Major.Minor.Patch`), an optional pre-release tag, and an optional build meta-tag. In this scheme, risk and functionality are the measures of significance. Breaking changes are indicated by increasing the major number (high risk), new non-breaking features increment the minor number (medium risk) and all other non-breaking changes increment the patch number (lowest risk). The presence of a pre-release tag (`-alpha`, `-beta`) indicates substantial risk, as does a major number of zero (`0.y.z`), which is used to indicate a work-in-progress that may contain any level of potentially breaking changes (highest risk). [†](#w-versioning) ℹ︎ [semver.org](https://semver.org/)
 
 Semantic Web
-: An extension of the World Wide Web through standards set by the World Wide Web Consortium (W3C). The goal of the Semantic Web is to make Internet data machine-readable. To enable the encoding of semantics with the data, technologies such as Resource Description Framework (RDF) and Web Ontology Language (OWL) are used. These technologies allow to formally represent metadata. For example, an ontology can describe concepts, relationships between entities, and categories of things. These embedded semantics offer significant advantages such as reasoning over data and operating with heterogeneous data sources. [†](#w-semantic-web)
+: An extension of the World Wide Web through standards set by the World Wide Web Consortium (W3C). The goal of the Semantic Web is to make Internet data machine-readable. To enable the encoding of semantics with the data, technologies such as Resource Description Framework (RDF) and Web Ontology Language (OWL) are used. These technologies allow formally representing metadata. For example, an ontology can describe concepts, relationships between entities, and categories of things. These embedded semantics offer significant advantages such as reasoning over data and operating with heterogeneous data sources. [†](#w-semantic-web)
 
 Semantics
 : For markup languages, the meaning and purpose of elements, element groups, and microformats.
@@ -327,7 +327,7 @@ Shortcut icon
 : → Favicon
 
 Shorthand
-: A term for CSS properties that allow to set the values of multiple other properties simultaneously. Using a shorthand property, it is possible to write more concise (and often more readable) style sheets. The CSS specification defines shorthand properties to group the definition of common properties acting on the same theme. For instance, the CSS `background` property is a shorthand property that can be used to define the values of `background-color`, `background-image`, `background-repeat`, `background-position`, and other background-related properties. [‡](#m-shorthand)
+: A term for CSS properties that allow setting the values of multiple other properties simultaneously. Using a shorthand property, it is possible to write more concise (and often more readable) style sheets. The CSS specification defines shorthand properties to group the definition of common properties acting on the same theme. For instance, the CSS `background` property is a shorthand property that can be used to define the values of `background-color`, `background-image`, `background-repeat`, `background-position`, and other background-related properties. [‡](#m-shorthand)
 
 SI
 : → Speed Index
@@ -372,13 +372,13 @@ Site
 : → Website
 
 Site isolation
-: A concept from the Chromium project that ensures that pages from different websites are put into different processes, sandboxed and therefore limiting what processes are allowed to do. Site isolation also enables to block processes from receiving sensitive data from other websites.
+: A concept from the Chromium project that ensures that pages from different websites are put into different processes, sandboxed and therefore limiting what processes are allowed to do. Site isolation also enables blocking processes from receiving sensitive data from other websites.
 
 Site map
 : A list of pages of a website. There are three primary kinds of site map: 1) site maps used during the planning of a website by its designers; 2) human-visible listings, typically hierarchical, of the pages on a site; and 3) structured listings (Sitemaps) intended for web crawlers such as search engines. [†](#w-site-map)
 
 Sitemaps
-: A protocol that allows to inform search engines about URLs on a website that are available for crawling. A sitemap is an XML file that lists the URLs for a site. It allows webmasters to include additional information about each URL: when it was last updated, how often it changes, and how important it is in relation to other URLs of the site. This allows search engines to crawl the site more efficiently and to find URLs that may be isolated from the rest of the site’s content. The Sitemaps protocol is a URL inclusion protocol and complements robots.txt, a URL exclusion protocol. The Sitemaps protocol was first released in 2005. [†](#w-sitemaps) ℹ︎ [sitemaps.org](https://www.sitemaps.org/)
+: A protocol that allows informing search engines about URLs on a website that are available for crawling. A sitemap is an XML file that lists the URLs for a site. It allows webmasters to include additional information about each URL: when it was last updated, how often it changes, and how important it is in relation to other URLs of the site. This allows search engines to crawl the site more efficiently and to find URLs that may be isolated from the rest of the site’s content. The Sitemaps protocol is a URL inclusion protocol and complements robots.txt, a URL exclusion protocol. The Sitemaps protocol was first released in 2005. [†](#w-sitemaps) ℹ︎ [sitemaps.org](https://www.sitemaps.org/)
 
 Skeleton screen
 : A UI that displays rudimentary placeholders while the actual content is being loaded. The respective placeholders commonly use a similar shape to the actual elements. Skeleton screens contribute to a faster perceived performance. The concept is attributed to a 2013 article by Luke Wroblewski.
@@ -688,7 +688,7 @@ Star
 : A UI pattern for the (visual) marking of a favorite, like a location (Google Maps) or a software project (GitHub).
 
 Star hack
-: A once-popular CSS hack allowing to apply declarations only to Internet Explorer 7 and below. The hack consisted of adding an asterisk (`*`) right in front of the property of a declaration so as to apply it in IE, while a declaration using the same—but “unprefixed”—property held for other browsers. The star hack is one of a class of similar hacks for Internet Explorer, as other characters, like an underscore (`_`), would have the same effect and would be used as well (underscore hack). ℹ︎ [browserhacks.com/#ie](http://browserhacks.com/#ie)
+: A once-popular CSS hack for applying declarations only to Internet Explorer 7 and below. The hack consisted of adding an asterisk (`*`) right in front of the property of a declaration so as to apply it in IE, while a declaration using the same—but “unprefixed”—property held for other browsers. The star hack is one of a class of similar hacks for Internet Explorer, as other characters, like an underscore (`_`), would have the same effect and would be used as well (underscore hack). ℹ︎ [browserhacks.com/#ie](http://browserhacks.com/#ie)
 
 Start of Authority
 : A type of resource record in the Domain Name System (DNS) containing administrative information about the zone, especially regarding zone transfers. The SOA record format is specified in RFC 1035. [†](#w-start-of-authority)
@@ -718,7 +718,7 @@ Static Site Generation
 : → Static Site Generator
 
 Static Site Generator
-: A usually template-based, often headless system that allows to generate static web pages.
+: A usually template-based, often headless system that allows generating static web pages.
 
 Status code
 : → HTTP status code

@@ -105,7 +105,7 @@ Increment
 : A term from the Scrum framework that describes all Product Backlog items completed during a Sprint, and the value of the increments of prior Sprints. The Increment is created by members of the Development Team. It must be usable and meet the definition of “Done.”
 
 Incremental Static Regeneration
-: Static generation on a per-page and on-demand basis, as opposed to regeneration of an entire website at build-time. Through this approach, ISR allows to significantly reduce build time.
+: Static generation on a per-page and on-demand basis, as opposed to regeneration of an entire website at build-time. Through this approach, ISR allows significantly reducing build time.
 
 Indexed color
 : A technique to manage digital images’ colors in a limited fashion, in order to save computer memory and file storage, while speeding up display refresh and file transfers. Indexed color is a form of vector quantization compression. When an image is encoded this way, color information is not directly carried by the image pixel data, but stored in a separate piece of data called a palette, that is, an array of color elements. [†](#w-indexed-color)
@@ -169,7 +169,7 @@ Infrastructure as Code
 : The process of managing and provisioning computer data centers through machine-readable definition files, rather than physical hardware configuration or interactive configuration tools. [†](#w-iac)
 
 Inheritance
-: The mechanism of basing an object or class upon another object (prototype-based inheritance) or class (class-based inheritance), retaining similar implementation. Also defined as deriving new classes (sub classes) from existing ones (super class or base class) and forming them into a hierarchy of classes. In most class-based object-oriented languages, an object created through inheritance (a “child object”) acquires all the properties and behaviors of the parent object (except: constructors, destructors, overloaded operators, and friend functions of the base class). Inheritance allows to create classes that are built upon existing classes, to specify a new implementation while maintaining the same behaviors (realizing an interface), to reuse code, and to independently extend original software via public classes and interfaces. [†](#w-inheritance)
+: The mechanism of basing an object or class upon another object (prototype-based inheritance) or class (class-based inheritance), retaining similar implementation. Also defined as deriving new classes (sub classes) from existing ones (super class or base class) and forming them into a hierarchy of classes. In most class-based object-oriented languages, an object created through inheritance (a “child object”) acquires all the properties and behaviors of the parent object (except: constructors, destructors, overloaded operators, and friend functions of the base class). Inheritance allows creating classes that are built upon existing classes, to specify a new implementation while maintaining the same behaviors (realizing an interface), to reuse code, and to independently extend original software via public classes and interfaces. [†](#w-inheritance)
 
 Initiative for Open Authentication
 : An industry-wide collaboration to develop an open reference architecture using open standards to promote the adoption of strong authentication. OATH has close to 30 coordinating and contributing members and is proposing standards for a variety of authentication technologies, with the aim of lowering costs and simplifying their functions. [†](#w-oath)

@@ -25,7 +25,7 @@ Tachyons
 : A presentational HTML/CSS framework. ℹ︎ [tachyons.io](https://tachyons.io/)
 
 Tag
-: In version control, a textual label that can be associated with a specific revision of a project maintained by a version control system. A tag allows to define a meaningful name to be given to a particular state of a project that is under version control. This label can then be used in place of the revision identifier for commands supported by the version control system. [†](#w-tag)
+: In version control, a textual label that can be associated with a specific revision of a project maintained by a version control system. A tag allows defining a meaningful name to be given to a particular state of a project that is under version control. This label can then be used in place of the revision identifier for commands supported by the version control system. [†](#w-tag)
 : In web development, either the start or end tag of an HTML element, like `<p>`, a paragraph’s start tag, or `</ul>`, an unordered list’s end tag. Not to be confused with an element.
 : → Message Authentication Code
 : → Tracking pixel
@@ -343,7 +343,7 @@ Trust Upon First Use
 : → Trust on First Use
 
 Trusted Types
-: A method to protect against cross-site scripting (XSS) attacks. Trusted Types allow to set certain policies for a browser to enforce, thereby avoiding known DOM XSS sinks. ℹ︎ [is.gd/M2xviK](https://web.archive.org/web/20191206151254/https://w3c.github.io/webappsec-trusted-types/dist/spec/)
+: A method to protect against cross-site scripting (XSS) attacks. Trusted Types allow setting certain policies for a browser to enforce, thereby avoiding known DOM XSS sinks. ℹ︎ [is.gd/M2xviK](https://web.archive.org/web/20191206151254/https://w3c.github.io/webappsec-trusted-types/dist/spec/)
 
 TrustRank
 : An algorithm that conducts link analysis to separate useful web pages from spam and helps search engine rank pages in SERPs (Search Engine Results Pages). It is a semi-automated process which means that it needs some human assistance in order to function properly. Search engines have many different algorithms and ranking factors that they use when measuring the quality of web pages, including TrustRank. [†](#w-trustrank)

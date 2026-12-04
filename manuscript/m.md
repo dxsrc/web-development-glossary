@@ -124,7 +124,7 @@ MDN Web Docs
 : A learning platform for web technologies and software that power the Web, including HTML, CSS, and JavaScript. The MDN Web Docs aim to “provide developers with the information they need to easily build projects on the open Web.” The project was started in 2005. [‡](#m-mdn) ℹ︎ [developer.mozilla.org](https://developer.mozilla.org/)
 
 MDX
-: A format that allows to write JSX in Markdown, including the importing of components. ℹ︎ [mdxjs.com](https://mdxjs.com/)
+: A format that allows writing JSX in Markdown, including the importing of components. ℹ︎ [mdxjs.com](https://mdxjs.com/)
 
 MEAN
 : A JavaScript software stack for building dynamic websites and applications. The MEAN stack is MongoDB, Express.js, AngularJS (or Angular), and Node.js. Because all components of the MEAN stack support programs that are written in JavaScript, MEAN applications can be written in one language for both client- and server-side execution environments. The “MEAN” acronym was coined in 2013. [†](#w-mean)

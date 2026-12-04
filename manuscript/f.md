@@ -254,7 +254,7 @@ Fork
 : The taking of a copy of source code from one software package and starting independent development on it, creating a distinct and separate piece of software. A fork can imply not merely a development branch, but also a split in the developer community, a form of schism. [†](#w-fork)
 
 Form
-: An interface that allows to enter data that is sent to a server for processing. Forms can resemble paper or database forms because web users fill out the forms using checkboxes, radio buttons, or text fields. In HTML, forms are set up using the `form` and related elements. [†](#w-form)
+: An interface that allows entering data that is sent to a server for processing. Forms can resemble paper or database forms because web users fill out the forms using checkboxes, radio buttons, or text fields. In HTML, forms are set up using the `form` and related elements. [†](#w-form)
 
 Formatting context
 : A concept that governs how boxes are laid out with CSS. There are different formatting contexts, like block formatting context, inline formatting context, and table formatting context.

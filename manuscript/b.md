@@ -218,7 +218,7 @@ Bookmark icon
 : → Favicon
 
 Bookmarklet
-: Unobtrusive JavaScript stored as the URL of a bookmark in a web browser or as a hyperlink on a web page. Bookmarklets allow to add one-click functionality to the respective browser or web page. [†](#w-bookmarklet)
+: Unobtrusive JavaScript stored as the URL of a bookmark in a web browser or as a hyperlink on a web page. Bookmarklets allow adding one-click functionality to the respective browser or web page. [†](#w-bookmarklet)
 
 Boolean
 : A data type that has one of two possible values (usually denoted true and false) which is intended to represent the two truth values of logic and Boolean algebra. It is named after George Boole, who first defined an algebraic system of logic in the mid-19th century. The Boolean data type is primarily associated with conditional statements. [†](#w-boolean)
@@ -294,7 +294,7 @@ Brewer’s Theorem
 : → CAP Theorem
 
 Bring Your Own License
-: A licensing model that allows to use available software licenses flexibly, both on-premise and in the cloud. While BYOL can help to save licensing cost, it comes with the responsibility of managing the respective licenses.
+: A licensing model that allows using available software licenses flexibly, both on-premise and in the cloud. While BYOL can help to save licensing cost, it comes with the responsibility of managing the respective licenses.
 
 Broken link
 : A hyperlink that does not work, or work anymore, that is, that points to a target that is not available. Broken links constitute link rot.

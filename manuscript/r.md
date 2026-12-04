@@ -65,7 +65,7 @@ React
 : A JavaScript library for building user interfaces. React was first released in 2013 and is maintained by Facebook and a community of individual developers and companies. React can be used as a base in the development of single-page or mobile applications. However, React is only concerned with rendering data to the DOM and so creating React applications usually requires the use of additional libraries for state management, routing, and interaction with APIs. [†](#w-react) ℹ︎ [reactjs.org](https://reactjs.org/)
 
 React Native
-: A mobile application framework first released in 2015 by Facebook. React Native enables to use the React library along with native mobile platform capabilities. [†](#w-react-native)
+: A mobile application framework first released in 2015 by Facebook. React Native enables using the React library along with native mobile platform capabilities. [†](#w-react-native)
 
 Reactive Extensions for JavaScript
 : A library for the development of asynchronous and event-based programs, with helpers for asynchronous or callback-based code. ℹ︎ [reactivex.io](https://reactivex.io/)
@@ -250,7 +250,7 @@ Request for Comments
 : A type of document from the technology community. An RFC document may come from many bodies including from the Internet Engineering Task Force (IETF), the Internet Research Task Force (IRTF), the Internet Architecture Board (IAB), or from independent authors. The RFC system is supported by the Internet Society (ISOC). An RFC is authored by engineers and computer scientists in the form of a memorandum describing methods, behaviors, research, or innovations applicable to the working of the Internet and Internet-connected systems. It is submitted either for peer review or to convey new concepts, information, and occasionally engineering humor. The IETF adopts some of the proposals published as RFCs as Internet Standards. [†](#w-rfc)
 
 Request header
-: An HTTP header that can be used in an HTTP request, and that does not relate to the content of the message. Request headers, like `Accept`, `Accept-*`, or `If-*`, allow to perform conditional requests; others like `Cookie`, `User-Agent`, or `Referer` narrow down the context so that the server can tailor the answer. Not all headers appearing in a request are request headers. For example, the `Content-Length` appearing in a `POST` request is actually an entity header referring to the size of the body of the request message. However, these entity headers are often called request headers in such a context. [‡](#m-request-header)
+: An HTTP header that can be used in an HTTP request, and that does not relate to the content of the message. Request headers, like `Accept`, `Accept-*`, or `If-*`, allow performing conditional requests; others like `Cookie`, `User-Agent`, or `Referer` narrow down the context so that the server can tailor the answer. Not all headers appearing in a request are request headers. For example, the `Content-Length` appearing in a `POST` request is actually an entity header referring to the size of the body of the request message. However, these entity headers are often called request headers in such a context. [‡](#m-request-header)
 
 Request method
 : → HTTP method
@@ -274,7 +274,7 @@ Resource Description Framework
 : A family of W3C specifications originally designed as a metadata data model. RDF has come to be used as a general method for conceptual description or modeling of information that is implemented in web resources, using a variety of syntax notations and data serialization formats. It is also used in knowledge management applications. RDF became a W3C Recommendation in 1999. [†](#w-rdf) ℹ︎ [w3.org/TR/rdf11-concepts](https://www.w3.org/TR/rdf11-concepts/)
 
 Resource Hints
-: A number of HTML link relationships that allow to indicate what resources to fetch ahead of time in order to improve performance. Resource Hints include `dns-prefetch`, `preconnect`, `prefetch`, and `prerender`, and can be implemented using the HTML `link` element as well as the `Link` HTTP header. ℹ︎ [w3.org/TR/resource-hints](https://www.w3.org/TR/resource-hints/)
+: A number of HTML link relationships that allow indicating what resources to fetch ahead of time in order to improve performance. Resource Hints include `dns-prefetch`, `preconnect`, `prefetch`, and `prerender`, and can be implemented using the HTML `link` element as well as the `Link` HTTP header. ℹ︎ [w3.org/TR/resource-hints](https://www.w3.org/TR/resource-hints/)
 
 Resource record
 : A DNS record type. Each resource record has a type (name and number), an expiration time (time to live), a class, and type-specific data. Resource records of the same type are described as a resource record set (RRset), having no special ordering. DNS resolvers return the entire set upon query, but servers may implement round-robin ordering to achieve load balancing. [†](#w-dns)

@@ -204,7 +204,7 @@ Event
 : An action or occurrence recognized by software, often originating asynchronously from the external environment, that may be handled by the software. Computer events can be generated or triggered by the system, by the user, or in other ways. Typically, events are handled synchronously with the program flow, that is, the software may have one or more dedicated places where events are handled, frequently an event loop. A source of events includes the user, who may interact with the software by way of, for example, keystrokes on the keyboard. Another source is a hardware device such as a timer. Software can also trigger its own set of events into the event loop, e.g., to communicate the completion of a task. Software that changes its behavior in response to events is said to be event-driven, often with the goal of being interactive. [†](#w-event)
 
 Event handler
-: A mechanism that allows to be notified of DOM events. Two common approaches are `addEventListener()` and specific `onevent` handlers. [‡](#m-event-handler)
+: A mechanism that makes it possible to be notified of DOM events. Two common approaches are `addEventListener()` and specific `onevent` handlers. [‡](#m-event-handler)
 
 Event loop
 : A programming construct or design pattern that waits for and dispatches events or messages in a program. The event loop works by making a request to some internal or external “event provider” (that generally blocks the request until an event has arrived), then calls the relevant event handler to dispatch the event. [†](#w-event-loop)
