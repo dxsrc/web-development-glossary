@@ -1,3 +1,4 @@
+settings.md
 frontmatter.md
 intro.md
 acknowledgments.md
