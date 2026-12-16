@@ -27,4 +27,4 @@ Zone file
 Zsh
 : → Z shell
 
-Q> Is something important missing, or did you find a mistake? Please [share your feedback](https://github.com/dxsrc/web-development-glossary-forum/issues)!
+A> Is something important missing, or did you find a mistake? Please [share your feedback](https://github.com/dxsrc/web-development-glossary-forum/issues)!
