@@ -22,7 +22,7 @@ Dark Mode
 : A color scheme that uses light-colored text, icons, and graphical user interface elements on a dark background. Light on dark color schemes require less energy to display on the most common display technologies. [†](#w-dark-mode)
 
 Dark pattern
-: A user interface that has been crafted to trick users into doing things. Another definition of a dark pattern is an instance where “user value is supplanted in favor of shareholder value.” The neologism “dark pattern” was coined in 2010 by Harry Brignull. [†](#w-dark-pattern) ℹ︎ [darkpatterns.org](https://www.darkpatterns.org/)
+: A user interface that has been crafted to trick users into doing things. Another definition of a dark pattern is an instance where “user value is supplanted in favor of shareholder value.” The neologism “dark pattern” was coined in 2010 by Harry Brignull. [†](#w-dark-pattern)
 
 Darknet
 : The part of the Internet below the private Deep Web that uses custom software and hidden networks superimposed on the architecture of the Internet. “Darknet” was originally often associated with the Tor network. Anonymous communication between whistle-blowers, journalists, and news organizations is also facilitated by the “Darknet” Tor network. [†](#w-darknet)

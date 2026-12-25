@@ -425,7 +425,7 @@ This book uses material from the following Wikipedia articles:
 * [GNU General Public License](https://en.wikipedia.org/wiki/GNU_General_Public_License){#w-gpl}
 * [GNU Project](https://en.wikipedia.org/wiki/GNU_Project){#w-gnu-project}
 * [Go (programming language)](https://en.wikipedia.org/wiki/Go_(programming_language)){#w-go}
-* [Goanna (software)](https://en.wikipedia.org/wiki/Goanna_(software)){#w-goanna}
+* [Goanna (software)](https://web.archive.org/web/20260622174640/https://en.wikipedia.org/wiki/Goanna_%28software%29){#w-goanna}
 * [Golden ratio](https://en.wikipedia.org/wiki/Golden_ratio){#w-golden-ratio}
 * [Google Cloud Platform](https://en.wikipedia.org/wiki/Google_Cloud_Platform){#w-gcp}
 * [Google Lighthouse](https://en.wikipedia.org/wiki/Google_Lighthouse){#w-lighthouse}
