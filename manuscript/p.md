@@ -79,7 +79,7 @@ Pareto Principle
 : The observation that for many events, roughly 80% of the effects come from 20% of the causes. It is named after Italian economist Vilfredo Pareto, who noted the 80/20 connection in 1896, as published in his first work, _Cours d’économie politique_. In it, Pareto showed that approximately 80% of the land in Italy was owned by 20% of the population. It is a similar axiom of business management that “80% of sales come from 20% of clients.” [†](#w-pareto-principle)
 
 Parkinson’s Law
-: The idea that work expands so as to fill the time available for its completion. Parkinson’s Law is sometimes applied to the growth of bureaucracy in an organization. It was stated in 1955 by Cyril Northcote Parkinson in an essay published in _The Economist_. A popular corollary is that “Work contracts to fit in the time we give it.” [†](#w-parkinsons-law)
+: The idea that work expands so as to fill the time available for its completion. Parkinson’s Law is sometimes applied to the growth of bureaucracy in an organization. It was stated in 1955 by Cyril Northcote Parkinson in an essay published in The Economist. A popular corollary is that “Work contracts to fit in the time we give it.” [†](#w-parkinsons-law)
 
 Parsed Character Data
 : A data definition that originated in Standard Generalized Markup Language (SGML), and that is also used in Extensible Markup Language (XML) document type definitions to designate mixed content XML elements. [†](#w-pcdata)
@@ -140,7 +140,7 @@ Penetration testing
 : An authorized simulated cyber attack on a computer system, performed to evaluate the security of the system. A penetration test is performed to identify both weaknesses (also referred to as vulnerabilities), including the potential for unauthorized parties to gain access to the system’s features and data, as well as strengths, enabling a full risk assessment to be completed. The process typically identifies the target systems and a particular goal, then reviews available information and undertakes various means to attain that goal. [†](#w-penetration-testing)
 
 Perceivable, Operable, Understandable, and Robust
-: The four major principles of WCAG 2.0. Information and user interface components must be presentable to users in ways they can perceive; user interface components and navigation must be operable; information and the operation of user interface must be understandable; and content must be robust enough that it can be interpreted reliably by a wide variety of user agents, including assistive technologies. [†](#w-wcag)
+: The four major principles of WCAG 2.0. Information and user interface components must be presentable to users in ways they can perceive; user interface components and navigation must be operable; information and the operation of the user interface must be understandable; and content must be robust enough that it can be interpreted reliably by a wide variety of user agents, including assistive technologies. [†](#w-wcag)
 
 Perceived performance
 : The perception of how quickly a software feature appears to perform a task. The amount of time an application takes to start up, or a file to download, is not made faster by showing a startup screen or a file progress dialog box, however, such a feature can make the interface appear faster to the user as well as providing a visual cue to let them know the system is handling their request. [†](#w-perceived-performance)

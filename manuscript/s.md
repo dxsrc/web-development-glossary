@@ -612,7 +612,7 @@ Squarespace
 : A website building and hosting company. It provides software as a service for website building and hosting, allowing users to use pre-built website templates and drag-and-drop elements to create and modify web pages. Squarespace was founded in 2003. [†](#w-squarespace) ℹ︎ [squarespace.com](https://www.squarespace.com/)
 
 Squint test
-: An improvised test for the effectiveness of a design, involving to squint the eyes when looking at the design to assess visual structure and hierarchy.
+: An improvised test for the effectiveness of a design, involving squinting the eyes when looking at the design to assess visual structure and hierarchy.
 
 src
 : A name conventionally used for the main folder for source code and files.

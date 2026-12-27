@@ -127,7 +127,7 @@ Dead code elimination
 : A compiler optimization to remove code which does not affect the program results. Removing such code has several benefits: It shrinks program size, an important consideration in some contexts, and it allows the running program to avoid executing irrelevant operations, which reduces its running time. Dead code elimination can also enable further optimizations by simplifying program structure. Dead code includes code that can never be executed (unreachable code), and code that only affects dead variables (written to, but never read again), that is, irrelevant to the program. [†](#w-dce)
 
 Dead letter queue
-: A queue that other queues can send messages that could not be processed successfully. Dead letter queues are useful to isolate unsuccessfully handled messages.
+: A queue to which other queues can send messages that could not be processed successfully. Dead letter queues are useful for isolating unsuccessfully handled messages.
 
 Debugging
 : The process of finding and resolving defects or problems within a computer program that prevent correct operation of application or system software. Debugging tactics can involve interactive debugging, control flow analysis, unit testing, integration testing, log file analysis, monitoring at the application or system level, memory dumps, and profiling. [†](#w-debugging)
@@ -408,7 +408,7 @@ DomainKeys Identified Mail
 : An email authentication method designed to detect forged sender addresses in email (email spoofing), a technique often used in phishing and email spam. DKIM allows the receiver to check that an email claimed to have come from a specific domain was indeed authorized by the owner of that domain. It achieves this by affixing a digital signature, linked to a domain name, to each outgoing email message. The recipient system can verify this by looking up the sender’s public key published in the DNS. DKIM is an Internet Standard, defined in 2011 in RFC 6376, with updates in RFC 8301 and 8463. [†](#w-dkim)
 
 Don’t Repeat Yourself
-: A principle of software development aimed at reducing repetition of software patterns, replacing it with abstractions or using data normalization to avoid redundancy. The DRY principle is stated as “Every piece of knowledge must have a single, unambiguous, authoritative representation within a system.” The principle has been introduced by Andy Hunt and Dave Thomas in their book _The Pragmatic Programmer_. [†](#w-dry)
+: A principle of software development aimed at reducing repetition of software patterns, replacing it with abstractions or using data normalization to avoid redundancy. The DRY principle is stated as “Every piece of knowledge must have a single, unambiguous, authoritative representation within a system.” The principle was introduced by Andy Hunt and Dave Thomas in their book _The Pragmatic Programmer_. [†](#w-dry)
 
 Doorway page
 : A web page that is created for the deliberate manipulation of search engine indexes (spamdexing). A doorway page will affect the index of a search engine by inserting results for particular phrases while sending visitors to a different page. Doorway pages that redirect visitors without their knowledge use some form of cloaking. This usually falls under Black Hat SEO. [†](#w-doorway-page)

@@ -43,7 +43,7 @@ Natural key
 : A type of unique key in a database formed of attributes that exist and are used in the external world outside the database (i.e., in the business domain or domain of discourse). In the relational model of data, a natural key is a superkey and is therefore a functional determinant for all attributes in a relation. [†](#w-natural-key)
 
 Natural user interface
-: A user interface that is effectively invisible, and remains invisible as the user learns increasingly complex interactions. The word “natural” is used because most computer interfaces use artificial control devices whose operation has to be learned. Examples include voice assistants, such as Alexa and Siri, touch and multi-touch interactions on today’s mobile phones and tablets, but also touch interfaces invisiblly integrated into the textiles furnitures. [†](#w-nui)
+: A user interface that is effectively invisible, and remains invisible as the user learns increasingly complex interactions. The word “natural” is used because most computer interfaces use artificial control devices whose operation has to be learned. Examples include voice assistants, such as Alexa and Siri, touch and multi-touch interactions on today’s mobile phones and tablets, but also touch interfaces invisibly integrated into the textiles of furniture. [†](#w-nui)
 
 Navigation
 : A menu UI element for website navigation.
@@ -90,7 +90,7 @@ Network packet
 : → Packet
 
 Neutral character
-: A character that has direction indeterminable without context. Examples include paragraph separators, tabs, and most other whitespace characters. Punctuation symbols that are common to many scripts, such as the colon, comma, full stop, and the no-break space also fall within this category. [†](#w-bidirectional)
+: A character whose direction is indeterminable without context. Examples include paragraph separators, tabs, and most other whitespace characters. Punctuation symbols that are common to many scripts, such as the colon, comma, full stop, and the no-break space also fall within this category. [†](#w-bidirectional)
 
 Newbie
 : A slang term for a novice or newcomer, or somebody inexperienced in a profession or activity. Contemporary use can particularly refer to a beginner or new user of computers, often concerning Internet activity, online gaming, or Linux use. Depending on the context and spelling variant used, the term can have derogatory connotations (and may be used as a term of abuse in Internet-based games), but is also often used for descriptive purposes only, without any value judgment. [†](#w-newbie)

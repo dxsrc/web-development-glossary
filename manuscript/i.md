@@ -145,7 +145,7 @@ Information foraging
 : A theory that applies the ideas from optimal foraging theory to understand how human users search for information. The theory is based on the assumption that, when searching for information, humans use “built-in” foraging mechanisms that evolved to help our animal ancestors find food. Importantly, better understanding of human search behavior can improve the usability of websites or any other user interface. [†](#w-information-foraging)
 
 Information overload
-: The difficulty in understanding an issue and effectively making decisions when one has too much information about that issue. Generally, the term is associated with the excessive quantity of daily information. Information overload most likely originated from information theory, which are studies in the storage, preservation, communication, compression, and extraction of information. [†](#w-information-overload)
+: The difficulty in understanding an issue and effectively making decisions when one has too much information about that issue. Generally, the term is associated with the excessive quantity of daily information. Information overload most likely originated from information theory, the study of the storage, preservation, communication, compression, and extraction of information. [†](#w-information-overload)
 
 Information retrieval
 : The activity of obtaining information system resources that are relevant to an information need from a collection of those resources. Information retrieval is the science of searching for information in a document, searching for documents themselves, and also searching for the metadata that describes data, and for databases of texts, images, or sounds. [†](#w-information-retrieval)
